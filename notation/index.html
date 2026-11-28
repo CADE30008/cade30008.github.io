@@ -792,6 +792,77 @@
           
         
       
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../L07-robustness-and-optimal-control/" class="md-nav__link ">
+              
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-presentation" viewBox="0 0 24 24"><path d="M2 3h20M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3M7 21l5-5 5 5"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  Lecture 7: Robustness, and optimal control
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--approved"></span>
+  
+
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_11_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_11">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+  Lecture 7: Robustness, and optimal control
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
         
       
         
@@ -808,7 +879,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_12" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -838,14 +909,14 @@
             </a>
             
               
-              <label class="md-nav__link " for="__nav_11" id="__nav_11_label" tabindex="0">
+              <label class="md-nav__link " for="__nav_12" id="__nav_12_label" tabindex="0">
                 <span class="md-nav__icon md-icon"></span>
               </label>
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_11_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_11">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_12_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_12">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1792,6 +1863,11 @@ the unit will ask for.</p>
 <td>PM</td>
 <td>Phase margin, in degrees.</td>
 <td><span class="arithmatex">\(P_\mathrm{m}\)</span>, <span class="arithmatex">\(\phi_\mathrm{m}\)</span>, <span class="arithmatex">\(\gamma\)</span>.</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(M_\mathrm{s}\)</span></td>
+<td>Peak sensitivity: the largest value <span class="arithmatex">\(\lvert S(j\omega)\rvert\)</span> takes over all frequencies. It equals <span class="arithmatex">\(1/d\)</span>, where <span class="arithmatex">\(d\)</span> is the shortest distance from <span class="arithmatex">\(L\)</span>'s Nyquist curve to the <span class="arithmatex">\(-1\)</span> point, so it says how close the loop comes to instability as the margins do, and it is always defined. GM and PM are each one crossing, and a loop whose phase never reaches <span class="arithmatex">\(-180^\circ\)</span> has an infinite gain margin while being no more robust for it. Smaller is better; by convention a design is held below about 2.</td>
+<td><span class="arithmatex">\(\lVert S\rVert_\infty\)</span>, the infinity norm of <span class="arithmatex">\(S\)</span>; <strong>peak sensitivity</strong>, <strong>maximum sensitivity</strong>. In MATLAB, <code>norm(S, Inf)</code> or <code>getPeakGain(S)</code>.</td>
 </tr>
 </tbody>
 </table>
